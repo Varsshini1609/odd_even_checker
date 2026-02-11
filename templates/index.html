@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Odd Even Checker (JavaScript)</h2>
+    
+    <input type="number" id="numInput" placeholder="Enter a number">
+    <button onclick="checkNumber()">Check</button>
+
+    <p id="displayResult" style="font-weight: bold; color: blue;"></p>
+
+    <script>
+        function checkNumber() {
+            // Get the value from the input box
+            let n = document.getElementById("numInput").value;
+            let resultText = document.getElementById("displayResult");
+
+            if (n === "") {
+                resultText.innerHTML = "Please enter a number first!";
+                return;
+            }
+
+            // The % (modulo) operator finds the remainder
+            if (n % 2 === 0) {
+                resultText.innerHTML = "Result: " + n + " is Even";
+            } else {
+                resultText.innerHTML = "Result: " + n + " is Odd";
+            }
+        }
+    </script>
+</body>
+</html>
